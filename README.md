@@ -1,3 +1,5 @@
+<p align="center"><img src="img/logo-ola.png" alt="Logo de la Iglesia OLA" width="160"></p>
+
 # Oakwood en español · Iglesia OLA
 
 **Página en vivo:** https://framber-rodriguez.github.io/ola-oakwood-guia/
@@ -26,7 +28,7 @@ La Iglesia OLA visita iglesias y comunidades hispanas para predicar y dar a cono
 - **Pública y sin login.** Cualquier persona la abre desde el celular con un enlace.
 - **No recibe datos.** La página no pide información personal ni documentos. Todo trámite se hace por los canales oficiales de Oakwood.
 - **Guía, no sitio oficial.** Es material informativo de la Iglesia OLA y no reemplaza el sitio de Oakwood University.
-- **Identidad de OLA.** Usa los colores del logo de la iglesia: azul rey, turquesa, dorado y blanco.
+- **Identidad de OLA.** Lleva el logo de la iglesia ([`img/logo-ola.png`](img/logo-ola.png)) y usa sus colores: azul rey, turquesa, dorado y blanco.
 
 ## Cómo editarla
 
@@ -35,7 +37,6 @@ Toda la página está en un solo archivo, [`index.html`](index.html), sin depend
 ## Ideas para más adelante
 
 - Datos de contacto de la Iglesia OLA (teléfono, correo, redes sociales).
-- El logo de la iglesia en el encabezado.
 - Calendario de visitas y eventos de reclutamiento.
 - Testimonios de estudiantes hispanos en Oakwood.
 
