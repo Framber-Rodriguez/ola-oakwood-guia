@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oakwood en español | Iglesia OLA</title>
+<meta name="description" content="Guía en español de la Iglesia OLA para estudiantes y familias hispanas que quieren estudiar en Oakwood University: admisión, becas y preguntas frecuentes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-900: #0b1f3a;
+    --navy-800: #12294b;
+    --navy-700: #1b3a66;
+    --gold-500: #c9a227;
+    --gold-400: #d8b84a;
+    --gold-100: #f7efd6;
+    --ink: #1c2430;
+    --muted: #5a6474;
+    --line: #e3e7ee;
+    --bg: #ffffff;
+    --bg-soft: #f5f7fa;
+    --radius: 14px;
+    --shadow: 0 1px 2px rgba(11,31,58,.06), 0 8px 24px rgba(11,31,58,.08);
+    --serif: "Source Serif 4", Georgia, serif;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--sans); color: var(--ink); background: var(--bg); line-height: 1.6; font-size: 17px; }
+  a { color: var(--navy-700); }
+  img { max-width: 100%; }
+  .container { width: min(1120px, 100% - 40px); margin-inline: auto; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--gold-500); color: var(--navy-900); padding: 8px 14px; z-index: 100; }
+  .skip:focus { left: 12px; top: 12px; }
+  :focus-visible { outline: 3px solid var(--gold-500); outline-offset: 2px; border-radius: 4px; }
+
+  /* Aviso superior */
+  .notice { background: var(--navy-900); color: #cfd8e6; font-size: 14px; }
+  .notice .container { display: flex; gap: 8px; justify-content: center; padding: 8px 0; text-align: center; flex-wrap: wrap; }
+  .notice a { color: var(--gold-400); font-weight: 600; }
+
+  /* Encabezado */
+  header.site { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header.site .container { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 16px; }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--navy-900); }
+  .brand-mark { width: 42px; height: 42px; border-radius: 10px; background: var(--navy-900); color: var(--gold-400); display: grid; place-items: center; font-family: var(--serif); font-weight: 700; font-size: 15px; letter-spacing: .5px; }
+  .brand-text strong { display: block; font-size: 17px; line-height: 1.1; }
+  .brand-text span { display: block; font-size: 12px; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+  nav.main ul { list-style: none; display: flex; gap: 28px; margin: 0; padding: 0; align-items: center; }
+  nav.main a { text-decoration: none; color: var(--ink); font-weight: 500; font-size: 15px; }
+  nav.main a:hover { color: var(--navy-700); }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; transition: transform .15s ease, background .15s ease, box-shadow .15s ease; border: 2px solid transparent; }
+  .btn:hover { transform: translateY(-1px); }
+  .btn-gold { background: var(--gold-500); color: var(--navy-900); }
+  .btn-gold:hover { background: var(--gold-400); box-shadow: 0 6px 18px rgba(201,162,39,.35); }
+  .btn-navy { background: var(--navy-900); color: #fff !important; }
+  .btn-navy:hover { background: var(--navy-700); }
+  .btn-outline { border-color: rgba(255,255,255,.5); color: #fff; }
+  .btn-outline:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+  .menu-toggle { display: none; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; font: inherit; cursor: pointer; }
+
+  /* Portada */
+  .hero { background: radial-gradient(1200px 500px at 85% -10%, rgba(201,162,39,.18), transparent 60%), linear-gradient(160deg, var(--navy-900), var(--navy-700)); color: #fff; padding: 88px 0 96px; }
+  .hero .container { display: grid; grid-template-columns: 1.3fr 1fr; gap: 56px; align-items: center; }
+  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--gold-400); margin-bottom: 14px; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(40px, 6vw, 64px); line-height: 1.05; margin: 0 0 20px; }
+  .hero h1 em { font-style: normal; color: var(--gold-400); }
+  .hero p.lead { font-size: 19px; color: #d6deea; max-width: 560px; margin: 0 0 32px; }
+  .hero .actions { display: flex; gap: 14px; flex-wrap: wrap; }
+  .quick { background: #fff; color: var(--ink); border-radius: var(--radius); padding: 28px; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+  .quick h2 { font-family: var(--serif); font-size: 22px; margin: 0 0 4px; color: var(--navy-900); }
+  .quick p { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
+  .quick ul { list-style: none; margin: 0; padding: 0; }
+  .quick li + li { border-top: 1px solid var(--line); }
+  .quick a { display: flex; justify-content: space-between; align-items: center; padding: 13px 2px; text-decoration: none; color: var(--navy-900); font-weight: 600; font-size: 15px; }
+  .quick a small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; }
+  .quick a:hover { color: var(--navy-700); }
+  .arrow { color: var(--gold-500); font-size: 18px; }
+
+  /* Secciones */
+  section { padding: 88px 0; }
+  section.soft { background: var(--bg-soft); }
+  .section-head { max-width: 680px; margin-bottom: 44px; }
+  .section-head .eyebrow { color: #9a7a12; }
+  .section-head h2 { font-family: var(--serif); font-size: clamp(30px, 4vw, 42px); line-height: 1.15; margin: 0 0 12px; color: var(--navy-900); }
+  .section-head p { margin: 0; color: var(--muted); font-size: 18px; }
+
+  /* Quiénes somos */
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  .about-points { display: grid; gap: 16px; }
+  .point { display: flex; gap: 16px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
+  .point .icon { flex: none; width: 44px; height: 44px; border-radius: 10px; background: var(--gold-100); color: #8a6c0e; display: grid; place-items: center; font-size: 20px; }
+  .point h3 { margin: 0 0 4px; font-size: 17px; color: var(--navy-900); }
+  .point p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  /* Pasos */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: step; }
+  .step { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .step .num { font-family: var(--serif); font-size: 15px; font-weight: 700; color: var(--navy-900); background: var(--gold-100); border: 1px solid #ecdca6; width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 18px; }
+  .step h3 { margin: 0 0 8px; font-size: 19px; color: var(--navy-900); }
+  .step p { margin: 0 0 18px; color: var(--muted); font-size: 15px; flex: 1; }
+  .step .links { display: grid; gap: 8px; }
+  .step .links a { font-weight: 600; font-size: 15px; text-decoration: none; }
+  .step .links a:hover { text-decoration: underline; }
+
+  /* Becas */
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .card { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; transition: border-color .15s, box-shadow .15s, transform .15s; }
+  .card:hover { border-color: var(--gold-500); box-shadow: var(--shadow); transform: translateY(-2px); }
+  .card .source { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .card h3 { font-family: var(--serif); font-size: 22px; margin: 8px 0 8px; color: var(--navy-900); }
+  .card p { margin: 0 0 16px; color: var(--muted); font-size: 15px; }
+  .card .go { color: var(--navy-700); font-weight: 600; font-size: 15px; }
+
+  /* Preguntas */
+  .faq-wrap { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start; }
+  .contact-box { background: var(--navy-900); color: #fff; border-radius: var(--radius); padding: 32px; }
+  .contact-box h3 { font-family: var(--serif); font-size: 24px; margin: 0 0 8px; }
+  .contact-box p { color: #cfd8e6; margin: 0 0 22px; font-size: 15px; }
+  .contact-box .row { display: flex; flex-direction: column; gap: 12px; }
+  .contact-box a.tel { color: #fff; font-weight: 600; text-decoration: none; font-size: 18px; }
+  details { border-bottom: 1px solid var(--line); }
+  details:first-of-type { border-top: 1px solid var(--line); }
+  summary { cursor: pointer; list-style: none; padding: 22px 40px 22px 0; font-weight: 600; font-size: 18px; color: var(--navy-900); position: relative; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font-size: 26px; font-weight: 400; color: var(--gold-500); transition: transform .2s; }
+  details[open] summary::after { content: "–"; }
+  details .answer { padding: 0 0 22px; color: var(--muted); }
+  details .answer p { margin: 0; }
+
+  /* Pie */
+  footer { background: var(--navy-900); color: #b9c4d6; padding: 56px 0 32px; font-size: 15px; }
+  footer .grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 40px; }
+  footer h4 { color: #fff; font-size: 14px; letter-spacing: .1em; text-transform: uppercase; margin: 0 0 14px; }
+  footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+  footer a { color: #dfe6f1; text-decoration: none; }
+  footer a:hover { color: var(--gold-400); }
+  footer .brand { color: #fff; margin-bottom: 14px; }
+  footer .brand-text span { color: #9fb0c8; }
+  .disclaimer { border-top: 1px solid rgba(255,255,255,.12); margin-top: 40px; padding-top: 24px; font-size: 13px; color: #94a3ba; }
+
+  @media (max-width: 960px) {
+    .hero .container, .about, .faq-wrap { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+    .cards { grid-template-columns: 1fr; }
+    footer .grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 760px) {
+    .menu-toggle { display: block; }
+    nav.main { display: none; position: absolute; top: 72px; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--line); padding: 16px 20px 24px; }
+    nav.main.open { display: block; }
+    nav.main ul { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .steps { grid-template-columns: 1fr; }
+    footer .grid { grid-template-columns: 1fr; }
+    section { padding: 64px 0; }
+    .hero { padding: 64px 0 72px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<div class="notice">
+  <div class="container">
+    <span>Guía en español de la Iglesia OLA. Para trámites oficiales visita</span>
+    <a href="https://oakwood.edu/" target="_blank" rel="noopener">oakwood.edu</a>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container">
+    <a class="brand" href="#inicio" aria-label="Iglesia OLA, inicio">
+      <span class="brand-mark" aria-hidden="true">OLA</span>
+      <span class="brand-text"><strong>Iglesia OLA</strong><span>Oakwood en español</span></span>
+    </a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav class="main" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#nosotros">Quiénes somos</a></li>
+        <li><a href="#admisiones">Admisión</a></li>
+        <li><a href="#becas">Becas</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+        <li><a class="btn btn-navy" href="https://apply.oakwood.edu/apply/" target="_blank" rel="noopener">Solicitar admisión</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="hero" id="inicio">
+    <div class="container">
+      <div>
+        <span class="eyebrow">Iglesia OLA · Oakwood Latino Adventist Church</span>
+        <h1>Tu camino a <em>Oakwood University</em>, en español.</h1>
+        <p class="lead">Una guía para estudiantes y familias hispanas que quieren conocer Oakwood University y no saben por dónde empezar. Te explicamos el proceso paso a paso y te llevamos a los recursos oficiales de la universidad.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#admisiones">Cómo solicitar admisión</a>
+          <a class="btn btn-outline" href="https://oakwood.edu/" target="_blank" rel="noopener">Conocer la universidad</a>
+        </div>
+      </div>
+      <aside class="quick" aria-labelledby="quick-title">
+        <h2 id="quick-title">Enlaces oficiales</h2>
+        <p>Accesos directos a Oakwood University.</p>
+        <ul>
+          <li><a href="https://apply.oakwood.edu/apply/" target="_blank" rel="noopener"><span>Solicitud de admisión<small>apply.oakwood.edu</small></span><span class="arrow">→</span></a></li>
+          <li><a href="https://catalog.oakwood.edu/" target="_blank" rel="noopener"><span>Catálogo académico<small>catalog.oakwood.edu</small></span><span class="arrow">→</span></a></li>
+          <li><a href="https://oakwood.edu/scholarships/" target="_blank" rel="noopener"><span>Becas<small>oakwood.edu</small></span><span class="arrow">→</span></a></li>
+          <li><a href="https://my.oakwood.edu/ICS" target="_blank" rel="noopener"><span>MyOakwood<small>Portal estudiantil</small></span><span class="arrow">→</span></a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <div class="container about">
+      <div class="section-head" style="margin-bottom:0">
+        <span class="eyebrow">Quiénes somos</span>
+        <h2>Una iglesia que acompaña a la comunidad hispana hacia Oakwood</h2>
+        <p>La Iglesia OLA (Oakwood Latino Adventist Church) visita iglesias y comunidades hispanas para predicar y para dar a conocer Oakwood University. Queremos que cada estudiante y su familia entiendan sus opciones y se sientan acompañados en su idioma.</p>
+      </div>
+      <div class="about-points">
+        <div class="point"><div class="icon" aria-hidden="true">✝</div><div><h3>Predicamos y visitamos</h3><p>Llevamos el mensaje a congregaciones hispanas y presentamos Oakwood como una opción para su futuro.</p></div></div>
+        <div class="point"><div class="icon" aria-hidden="true">🎓</div><div><h3>Orientamos a las familias</h3><p>Explicamos en español cómo funciona la admisión, las becas y la ayuda financiera.</p></div></div>
+        <div class="point"><div class="icon" aria-hidden="true">🤝</div><div><h3>Te conectamos con Oakwood</h3><p>Los trámites se hacen con la universidad. Te llevamos a los canales oficiales correctos.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="admisiones">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Admisión universitaria</span>
+        <h2>Empieza por aquí</h2>
+        <p>Explora qué quieres estudiar, revisa los requisitos para tu caso e inicia tu solicitud en el portal oficial.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">1</div>
+          <h3>Explora los programas</h3>
+          <p>Consulta el catálogo de Oakwood para ver las carreras y programas que ofrece la universidad.</p>
+          <div class="links"><a href="https://catalog.oakwood.edu/" target="_blank" rel="noopener">Ver catálogo académico →</a></div>
+        </article>
+        <article class="step">
+          <div class="num">2</div>
+          <h3>Revisa los requisitos</h3>
+          <p>Prepara tus expedientes académicos y confirma con Admisiones qué documentos necesitas. Hay requisitos aparte para solicitantes internacionales.</p>
+          <div class="links">
+            <a href="https://catalog.oakwood.edu/admission-of-new-undergraduate-students" target="_blank" rel="noopener">Requisitos de admisión →</a>
+            <a href="https://catalog.oakwood.edu/admission-of-international-applicants" target="_blank" rel="noopener">Solicitantes internacionales →</a>
+          </div>
+        </article>
+        <article class="step">
+          <div class="num">3</div>
+          <h3>Inicia tu solicitud</h3>
+          <p>Si solicitas por primera vez, crea una cuenta en el portal de solicitudes. No necesitas una cuenta de MyOakwood para comenzar.</p>
+          <div class="links"><a href="https://apply.oakwood.edu/apply/" target="_blank" rel="noopener">Abrir la solicitud oficial →</a></div>
+        </article>
+        <article class="step">
+          <div class="num">4</div>
+          <h3>Planea los costos</h3>
+          <p>Revisa las becas de Oakwood y, si eres elegible para ayuda federal, completa la FAFSA en español.</p>
+          <div class="links"><a href="#becas">Ver becas y ayuda →</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="becas">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Costos y apoyo</span>
+        <h2>Becas y ayuda financiera</h2>
+        <p>Revisa los costos, las becas de Oakwood y las opciones de ayuda financiera. Si eres elegible para ayuda federal, también puedes consultar la FAFSA en español.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="https://oakwood.edu/scholarships/" target="_blank" rel="noopener">
+          <span class="source">Oakwood University</span>
+          <h3>Becas de Oakwood</h3>
+          <p>Becas que ofrece la universidad y cómo solicitarlas.</p>
+          <span class="go">Ver becas →</span>
+        </a>
+        <a class="card" href="https://oakwood.edu/financial-aid/" target="_blank" rel="noopener">
+          <span class="source">Oakwood University</span>
+          <h3>Ayuda financiera</h3>
+          <p>Costos, opciones de pago y la oficina de ayuda financiera.</p>
+          <span class="go">Ver ayuda financiera →</span>
+        </a>
+        <a class="card" href="https://studentaid.gov/es/apply-for-aid/fafsa" target="_blank" rel="noopener">
+          <span class="source">Federal Student Aid</span>
+          <h3>FAFSA en español</h3>
+          <p>La solicitud federal de ayuda estudiantil, en español.</p>
+          <span class="go">Ir a la FAFSA →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="preguntas">
+    <div class="container faq-wrap">
+      <div>
+        <div class="section-head" style="margin-bottom:28px">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>¿Todavía tienes dudas?</h2>
+          <p>Para confirmar requisitos, fechas o el estado de tu solicitud, comunícate directamente con Admisiones de Oakwood.</p>
+        </div>
+        <div class="contact-box">
+          <h3>Admisiones de Oakwood</h3>
+          <p>La oficina oficial que revisa tu solicitud y tus documentos.</p>
+          <div class="row">
+            <a class="btn btn-gold" href="mailto:admissions@oakwood.edu">Escribir a Admisiones</a>
+            <a class="tel" href="tel:+12567267356">☎ 256-726-7356</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <details>
+          <summary>¿Oakwood University y MyOakwood son lo mismo?</summary>
+          <div class="answer"><p><a href="https://oakwood.edu/" target="_blank" rel="noopener">Oakwood University</a> es el sitio público para conocer la universidad. <a href="https://my.oakwood.edu/ICS" target="_blank" rel="noopener">MyOakwood</a> es el portal estudiantil. Para solicitar admisión por primera vez, usa el <a href="https://apply.oakwood.edu/apply/" target="_blank" rel="noopener">portal de solicitudes</a>.</p></div>
+        </details>
+        <details>
+          <summary>¿Dónde veo qué documentos me piden?</summary>
+          <div class="answer"><p>Empieza por el <a href="https://catalog.oakwood.edu/admission-of-new-undergraduate-students" target="_blank" rel="noopener">catálogo de admisión</a>. Si solicitas desde el extranjero como estudiante internacional, revisa los <a href="https://catalog.oakwood.edu/admission-of-international-applicants" target="_blank" rel="noopener">requisitos para solicitantes internacionales</a>. Si no sabes cuál aplica a tu caso, consulta con Admisiones.</p></div>
+        </details>
+        <details>
+          <summary>¿Puedo enviar mis documentos por esta página?</summary>
+          <div class="answer"><p>No. Esta guía no recibe datos, documentos ni solicitudes. Usa los canales oficiales de Oakwood para completar tu trámite.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué hace la Iglesia OLA en este proceso?</summary>
+          <div class="answer"><p>La Iglesia OLA da a conocer Oakwood en las comunidades hispanas y orienta a las familias en español. La admisión, las becas y la ayuda financiera las decide y las gestiona Oakwood University.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="grid">
+      <div>
+        <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">OLA</span><span class="brand-text"><strong>Iglesia OLA</strong><span>Oakwood Latino Adventist Church</span></span></a>
+        <p>Guía en español para estudiantes y familias hispanas interesadas en Oakwood University.</p>
+      </div>
+      <div>
+        <h4>Esta guía</h4>
+        <ul>
+          <li><a href="#nosotros">Quiénes somos</a></li>
+          <li><a href="#admisiones">Admisión</a></li>
+          <li><a href="#becas">Becas</a></li>
+          <li><a href="#preguntas">Preguntas</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Oakwood University</h4>
+        <ul>
+          <li><a href="https://oakwood.edu/" target="_blank" rel="noopener">Sitio oficial</a></li>
+          <li><a href="https://apply.oakwood.edu/apply/" target="_blank" rel="noopener">Solicitud de admisión</a></li>
+          <li><a href="https://my.oakwood.edu/ICS" target="_blank" rel="noopener">MyOakwood</a></li>
+          <li><a href="mailto:admissions@oakwood.edu">admissions@oakwood.edu</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">Guía informativa preparada por la Iglesia OLA. No es el sitio oficial de Oakwood University ni lo reemplaza. Confirma siempre requisitos, fechas y costos con Oakwood University.</p>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('menu');
+  toggle.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  menu.addEventListener('click', e => {
+    if (e.target.tagName === 'A') { menu.classList.remove('open'); toggle.setAttribute('aria-expanded', false); }
+  });
+</script>
+</body>
+</html>
